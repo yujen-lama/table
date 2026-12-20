@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>My College Profile</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="top">
+        <h1>My College Profile</h1>
+        <p>Welcome to my personal webpage.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About Me</a> |
+        <a href="#education">Education</a> |
+        <a href="#interests">Interests</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- About Me -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="pp me.png"
+                 alt="My Profile Photo"
+                 width="300"
+                 height="390">
+
+            <p>
+                Hello! My name is <strong>Yujen Lama</strong>.
+                I am a college student interested in
+                <em>technology, learning and creativity</em>.
+            </p>
+
+            <p>
+                I enjoy learning new skills and improving my knowledge.
+                My goal is to become a skilled professional.
+            </p>
+
+            <p>
+                Visit
+                <a href="https://www.w3schools.com/html/">
+                    W3Schools HTML Tutorial
+                </a>
+                to learn more about HTML.
+            </p>
+
+            <p>
+                <a href="#contact">Go to Contact Form</a>
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <h2>My Education</h2>
+
+            <p>My educational details are given below:</p>
+
+            <table border="1">
+                <tr>
+                    <th>Level</th>
+                    <th>Institution</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>School</td>
+                    <td>A.L.A</td>
+                    <td>Completed</td>
+                </tr>
+
+                <tr>
+                    <td>+2</td>
+                    <td>KIST College</td>
+                    <td>Completed</td>
+                </tr>
+
+                <tr>
+                    <td>Bachelor</td>
+                    <td>Thames International College</td>
+                    <td>Currently Studying</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Interests -->
+        <section id="interests">
+            <h2>My Interests and Goals</h2>
+
+            <article>
+                <h3>My Hobbies</h3>
+
+                <p>Some activities I enjoy:</p>
+
+                <!-- Unordered List -->
+                <ul>
+                    <li>Playing games</li>
+                    <li>Listening to music</li>
+                    <li>Learning computer skills</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>My Goals</h3>
+
+                <p>My main goals are:</p>
+
+                <!-- Ordered List -->
+                <ol>
+                    <li>Complete my college studies.</li>
+                    <li>Improve my technical knowledge.</li>
+                    <li>Build a successful career.</li>
+                </ol>
+            </article>
+        </section>
+
+        <!-- Audio -->
+        <section id="media">
+            <h2>Audio Sample</h2>
+
+            <p>Listen to the audio below:</p>
+
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                        type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname"
+                           name="fullname"
+                           placeholder="Enter your name"
+                           required>
+                    <br><br>
+
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone"
+                           name="phone"
+                           placeholder="Enter phone number">
+                    <br><br>
+
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob">
+                    <br><br>
+
+                    <label for="topic">Reason for Contact:</label><br>
+                    <select id="topic" name="topic">
+                        <option value="general">General Enquiry</option>
+                        <option value="study">Study Related</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <br><br>
+
+                    <label for="message">Message:</label><br>
+                    <textarea id="message"
+                              name="message"
+                              rows="4"
+                              cols="30"
+                              placeholder="Write your message"></textarea>
+                    <br><br>
+
+                    <input type="checkbox" id="agree"
+                           name="agree" required>
+                    <label for="agree">
+                        I confirm that the information is correct.
+                    </label>
+                    <br><br>
+
+                    <input type="submit" value="Submit">
+
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My College Profile. All Rights Reserved.</p>
+        <a href="#top">Back to Top</a>
+    </footer>
+
+</body>
+</html>
